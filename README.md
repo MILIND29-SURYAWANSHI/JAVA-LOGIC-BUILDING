@@ -1,18 +1,75 @@
-# Java DSA Solutions
 
-Two beginner-friendly Java solutions:
+# Java LeetCode Solutions
 
-1. **TwoSum.java** — finds two array indices whose values add up to a target using a HashMap.
-2. **AddTwoNumbers.java** — adds two numbers represented by reverse-order linked lists.
+A collection of Data Structures and Algorithms problems solved using Java.
 
-## Run
+This repository documents my problem-solving journey, DSA practice, and continuous learning through LeetCode.
 
-```bash
-javac TwoSum.java
-java TwoSum
+---
 
-javac AddTwoNumbers.java
-java AddTwoNumbers
+## About
+
+- **Language:** Java
+- **Platform:** LeetCode
+- **Focus:** Data Structures & Algorithms
+- **Goal:** Improve problem-solving and coding skills.
+
+## Topics
+
+- Arrays & Strings
+- HashMap & HashSet
+- Linked Lists
+- Stack & Queue
+- Searching & Sorting
+- Recursion & Backtracking
+- Trees & Binary Trees
+- Graphs
+- Dynamic Programming
+- Greedy Algorithms
+- Bit Manipulation
+
+## Problems Solved
+
+| # | Problem | Topic | Approach |
+|---|---|---|---|
+| 01 | Two Sum | Array, HashMap | HashMap |
+| 02 | Add Two Numbers | Linked List | Dummy Node |
+
+## Complexity Analysis
+
+Understanding the efficiency of every solution through:
+
+- Time Complexity
+- Space Complexity
+- Optimised Approaches
+
+## Structure
+
+```text
+Java-LeetCode-Solutions/
+│
+├── Arrays/
+├── Strings/
+├── Hashing/
+├── LinkedList/
+├── Stack/
+├── Queue/
+├── Trees/
+├── Graphs/
+├── DynamicProgramming/
+│
+└── README.md
 ```
 
-Both files are standalone Java programs with example `main` methods. You can also copy the solution methods into LeetCode's editor.
+## Goals
+
+- Strengthen DSA fundamentals.
+- Solve problems consistently.
+- Develop logical thinking.
+- Write clean and optimised code.
+- Prepare for technical interviews.
+
+---
+
+**Learning. Practising. Improving.**
+
