@@ -28,12 +28,6 @@ This repository documents my problem-solving journey, DSA practice, and continuo
 - Greedy Algorithms
 - Bit Manipulation
 
-## Problems Solved
-
-| # | Problem | Topic | Approach |
-|---|---|---|---|
-| 01 | Two Sum | Array, HashMap | HashMap |
-| 02 | Add Two Numbers | Linked List | Dummy Node |
 
 ## Complexity Analysis
 
